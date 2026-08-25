@@ -1,0 +1,7 @@
+# Vehicle geometry and limits in SI units.
+vehicle:
+  length: 4.0          # metres, bumper to bumper
+  width: 1.8           # metres, excluding mirrors
+  wheelbase: 2.7       # metres, used by the kinematic bicycle model
+  max_speed: 15.0      # m/s (54 km/h)
+  max_steering: 0.5    # radians at the front wheel (~28.6 degrees)
