@@ -1,0 +1,18 @@
+{
+  "name": "indian-roads-av-sim",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Adaptive Path Planning & Collision Avoidance for Autonomous Vehicles on Unstructured Indian Roads (SIH 26037) - 3D prototype",
+  "scripts": {
+    "dev": "vite --host",
+    "build": "vite build",
+    "preview": "vite preview --host"
+  },
+  "devDependencies": {
+    "vite": "^5.4.10"
+  },
+  "dependencies": {
+    "three": "^0.169.0"
+  }
+}
