@@ -1,0 +1,62 @@
+[
+    {
+        "type": "car",
+        "confidence": 0.94,
+        "position": "CENTER",
+        "danger": "MEDIUM",
+        "bbox": {
+            "x1": 333,
+            "y1": 202,
+            "x2": 502,
+            "y2": 315
+        }
+    },
+    {
+        "type": "cow",
+        "confidence": 0.93,
+        "position": "LEFT",
+        "danger": "HIGH",
+        "bbox": {
+            "x1": 42,
+            "y1": 236,
+            "x2": 273,
+            "y2": 497
+        }
+    },
+    {
+        "type": "car",
+        "confidence": 0.87,
+        "position": "LEFT",
+        "danger": "MEDIUM",
+        "bbox": {
+            "x1": 94,
+            "y1": 207,
+            "x2": 160,
+            "y2": 251
+        }
+    },
+    {
+        "type": "car",
+        "confidence": 0.72,
+        "position": "RIGHT",
+        "danger": "LOW",
+        "bbox": {
+            "x1": 606,
+            "y1": 194,
+            "x2": 659,
+            "y2": 216
+        }
+    },
+    {
+        "type": "car",
+        "confidence": 0.28,
+        "position": "CENTER",
+        "danger": "LOW",
+        "bbox": {
+            "x1": 276,
+            "y1": 199,
+            "x2": 289,
+            "y2": 209
+        }
+    }
+]
