@@ -1,0 +1,320 @@
+{
+  "timestamp": 2.0,
+  "objects": [
+    {
+      "id": "cow_1",
+      "obj_class": "cow",
+      "category": "STATIC",
+      "speed": 0.0,
+      "heading": 0.0,
+      "predictions": [
+        {
+          "t": 0.5,
+          "x": 14.0,
+          "y": 1.8,
+          "radius": 1.025,
+          "major_axis": 1.025,
+          "minor_axis": 1.025,
+          "heading": 0.0
+        },
+        {
+          "t": 1.0,
+          "x": 14.0,
+          "y": 1.8,
+          "radius": 1.05,
+          "major_axis": 1.05,
+          "minor_axis": 1.05,
+          "heading": 0.0
+        },
+        {
+          "t": 1.5,
+          "x": 14.0,
+          "y": 1.8,
+          "radius": 1.075,
+          "major_axis": 1.075,
+          "minor_axis": 1.075,
+          "heading": 0.0
+        },
+        {
+          "t": 2.0,
+          "x": 14.0,
+          "y": 1.8,
+          "radius": 1.1,
+          "major_axis": 1.1,
+          "minor_axis": 1.1,
+          "heading": 0.0
+        },
+        {
+          "t": 2.5,
+          "x": 14.0,
+          "y": 1.8,
+          "radius": 1.125,
+          "major_axis": 1.125,
+          "minor_axis": 1.125,
+          "heading": 0.0
+        },
+        {
+          "t": 3.0,
+          "x": 14.0,
+          "y": 1.8,
+          "radius": 1.15,
+          "major_axis": 1.15,
+          "minor_axis": 1.15,
+          "heading": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pedestrian_1",
+      "obj_class": "pedestrian",
+      "category": "ERRATIC",
+      "speed": 0.971,
+      "heading": 1.3633,
+      "predictions": [
+        {
+          "t": 0.5,
+          "x": 8.45,
+          "y": -1.363,
+          "radius": 1.171,
+          "major_axis": 1.171,
+          "minor_axis": 1.171,
+          "heading": 1.3633
+        },
+        {
+          "t": 1.0,
+          "x": 8.5,
+          "y": -1.125,
+          "radius": 1.843,
+          "major_axis": 1.843,
+          "minor_axis": 1.843,
+          "heading": 1.3633
+        },
+        {
+          "t": 1.5,
+          "x": 8.55,
+          "y": -0.888,
+          "radius": 2.514,
+          "major_axis": 2.514,
+          "minor_axis": 2.514,
+          "heading": 1.3633
+        },
+        {
+          "t": 2.0,
+          "x": 8.6,
+          "y": -0.65,
+          "radius": 3.185,
+          "major_axis": 3.185,
+          "minor_axis": 3.185,
+          "heading": 1.3633
+        },
+        {
+          "t": 2.5,
+          "x": 8.65,
+          "y": -0.413,
+          "radius": 3.857,
+          "major_axis": 3.857,
+          "minor_axis": 3.857,
+          "heading": 1.3633
+        },
+        {
+          "t": 3.0,
+          "x": 8.7,
+          "y": -0.175,
+          "radius": 4.528,
+          "major_axis": 4.528,
+          "minor_axis": 4.528,
+          "heading": 1.3633
+        }
+      ]
+    },
+    {
+      "id": "auto_rickshaw_1",
+      "obj_class": "auto_rickshaw",
+      "category": "ERRATIC",
+      "speed": 6.053,
+      "heading": 0.1326,
+      "predictions": [
+        {
+          "t": 0.5,
+          "x": 35.5,
+          "y": 1.3,
+          "radius": 2.507,
+          "major_axis": 2.507,
+          "minor_axis": 2.507,
+          "heading": 0.1326
+        },
+        {
+          "t": 1.0,
+          "x": 37.0,
+          "y": 1.5,
+          "radius": 3.813,
+          "major_axis": 3.813,
+          "minor_axis": 3.813,
+          "heading": 0.1326
+        },
+        {
+          "t": 1.5,
+          "x": 38.5,
+          "y": 1.7,
+          "radius": 5.12,
+          "major_axis": 5.12,
+          "minor_axis": 5.12,
+          "heading": 0.1326
+        },
+        {
+          "t": 2.0,
+          "x": 40.0,
+          "y": 1.9,
+          "radius": 6.427,
+          "major_axis": 6.427,
+          "minor_axis": 6.427,
+          "heading": 0.1326
+        },
+        {
+          "t": 2.5,
+          "x": 41.5,
+          "y": 2.1,
+          "radius": 7.733,
+          "major_axis": 7.733,
+          "minor_axis": 7.733,
+          "heading": 0.1326
+        },
+        {
+          "t": 3.0,
+          "x": 43.0,
+          "y": 2.3,
+          "radius": 9.04,
+          "major_axis": 9.04,
+          "minor_axis": 9.04,
+          "heading": 0.1326
+        }
+      ]
+    },
+    {
+      "id": "car_1",
+      "obj_class": "car",
+      "category": "LINEAR",
+      "speed": 10.0,
+      "heading": 0.0,
+      "predictions": [
+        {
+          "t": 0.5,
+          "x": 60.0,
+          "y": 1.5,
+          "radius": 3.125,
+          "major_axis": 3.125,
+          "minor_axis": 1.075,
+          "heading": 0.0
+        },
+        {
+          "t": 1.0,
+          "x": 65.0,
+          "y": 1.5,
+          "radius": 4.05,
+          "major_axis": 4.05,
+          "minor_axis": 1.15,
+          "heading": 0.0
+        },
+        {
+          "t": 1.5,
+          "x": 70.0,
+          "y": 1.5,
+          "radius": 4.975,
+          "major_axis": 4.975,
+          "minor_axis": 1.225,
+          "heading": 0.0
+        },
+        {
+          "t": 2.0,
+          "x": 75.0,
+          "y": 1.5,
+          "radius": 5.9,
+          "major_axis": 5.9,
+          "minor_axis": 1.3,
+          "heading": 0.0
+        },
+        {
+          "t": 2.5,
+          "x": 80.0,
+          "y": 1.5,
+          "radius": 6.825,
+          "major_axis": 6.825,
+          "minor_axis": 1.375,
+          "heading": 0.0
+        },
+        {
+          "t": 3.0,
+          "x": 85.0,
+          "y": 1.5,
+          "radius": 7.75,
+          "major_axis": 7.75,
+          "minor_axis": 1.45,
+          "heading": 0.0
+        }
+      ]
+    },
+    {
+      "id": "pothole_1",
+      "obj_class": "pothole",
+      "category": "STATIC",
+      "speed": 0.0,
+      "heading": 0.0,
+      "predictions": [
+        {
+          "t": 0.5,
+          "x": 18.5,
+          "y": 0.0,
+          "radius": 0.525,
+          "major_axis": 0.525,
+          "minor_axis": 0.525,
+          "heading": 0.0
+        },
+        {
+          "t": 1.0,
+          "x": 18.5,
+          "y": 0.0,
+          "radius": 0.55,
+          "major_axis": 0.55,
+          "minor_axis": 0.55,
+          "heading": 0.0
+        },
+        {
+          "t": 1.5,
+          "x": 18.5,
+          "y": 0.0,
+          "radius": 0.575,
+          "major_axis": 0.575,
+          "minor_axis": 0.575,
+          "heading": 0.0
+        },
+        {
+          "t": 2.0,
+          "x": 18.5,
+          "y": 0.0,
+          "radius": 0.6,
+          "major_axis": 0.6,
+          "minor_axis": 0.6,
+          "heading": 0.0
+        },
+        {
+          "t": 2.5,
+          "x": 18.5,
+          "y": 0.0,
+          "radius": 0.625,
+          "major_axis": 0.625,
+          "minor_axis": 0.625,
+          "heading": 0.0
+        },
+        {
+          "t": 3.0,
+          "x": 18.5,
+          "y": 0.0,
+          "radius": 0.65,
+          "major_axis": 0.65,
+          "minor_axis": 0.65,
+          "heading": 0.0
+        }
+      ]
+    }
+  ]
+}

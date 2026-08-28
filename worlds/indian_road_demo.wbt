@@ -1,0 +1,156 @@
+#VRML_SIM R2023b utf8
+
+WorldInfo {
+  info [
+    "Unstructured Indian Road Autonomous Vehicle Simulation",
+    "MathWorks Hackathon Problem Statement 26037",
+    "Prediction Module (The Imagination) Integration"
+  ]
+  title "Indian Road Collision Avoidance"
+  basicTimeStep 32
+  coordinateSystem "ENU"
+}
+
+Viewpoint {
+  orientation -0.57 0.57 0.57 2.09
+  position 0 -45 50
+}
+
+TexturedBackground {
+}
+
+TexturedBackgroundLight {
+}
+
+# Ground Road Surface
+Solid {
+  translation 0 0 0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.15 0.15 0.15
+        roughness 0.8
+        metalness 0.1
+      }
+      geometry Box {
+        size 30 100 0.1
+      }
+    }
+  ]
+  boundingObject Box {
+    size 30 100 0.1
+  }
+}
+
+# Prediction Supervisor Controller Node
+Robot {
+  name "prediction_supervisor"
+  controller "prediction_controller"
+  supervisor TRUE
+  synchronization TRUE
+}
+
+# Obstacle 1: Cow (Static animal on road)
+DEF COW_1 Solid {
+  translation 2 15 0.8
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.8 0.75 0.65
+        roughness 0.9
+      }
+      geometry Box {
+        size 1.2 2.0 1.5
+      }
+    }
+  ]
+  name "cow_1"
+  boundingObject Box {
+    size 1.2 2.0 1.5
+  }
+}
+
+# Obstacle 2: Pedestrian (Erratic crossing human)
+DEF PEDESTRIAN_1 Solid {
+  translation -4 8 0.9
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.2 0.4 0.9
+        roughness 0.5
+      }
+      geometry Capsule {
+        height 1.2
+        radius 0.3
+      }
+    }
+  ]
+  name "pedestrian_1"
+  boundingObject Capsule {
+    height 1.2
+    radius 0.3
+  }
+}
+
+# Obstacle 3: Auto-Rickshaw (Erratic swerving 3-wheeler)
+DEF AUTO_RICKSHAW_1 Solid {
+  translation -1 25 1.0
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.95 0.8 0.1
+        roughness 0.4
+      }
+      geometry Box {
+        size 1.4 2.6 1.8
+      }
+    }
+  ]
+  name "auto_rickshaw_1"
+  boundingObject Box {
+    size 1.4 2.6 1.8
+  }
+}
+
+# Obstacle 4: Car (Linear moving vehicle)
+DEF CAR_1 Solid {
+  translation 3 35 0.75
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.85 0.1 0.1
+        roughness 0.3
+        metalness 0.8
+      }
+      geometry Box {
+        size 1.8 4.2 1.4
+      }
+    }
+  ]
+  name "car_1"
+  boundingObject Box {
+    size 1.8 4.2 1.4
+  }
+}
+
+# Obstacle 5: Pothole (Static road hazard)
+DEF POTHOLE_1 Solid {
+  translation 0.5 18 0.05
+  children [
+    Shape {
+      appearance PBRAppearance {
+        baseColor 0.05 0.05 0.05
+        roughness 0.95
+      }
+      geometry Cylinder {
+        height 0.05
+        radius 0.6
+      }
+    }
+  ]
+  name "pothole_1"
+  boundingObject Cylinder {
+    height 0.05
+    radius 0.6
+  }
+}
